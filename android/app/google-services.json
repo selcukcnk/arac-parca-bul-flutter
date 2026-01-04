@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "332344876454",
+    "project_id": "parca-bul",
+    "storage_bucket": "parca-bul.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332344876454:android:c36ff352b1d6a874708367",
+        "android_client_info": {
+          "package_name": "com.example.parca_bul"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwQl-RSL9O-e_q7P0pCmA_ULRHBl1unMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

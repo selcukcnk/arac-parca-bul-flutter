@@ -1,0 +1,25 @@
+name: parca_bul
+description: A Flutter app scaffold for a parts marketplace
+publish_to: 'none'
+version: 0.1.0+1
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  firebase_core: ^2.9.0
+  firebase_auth: ^4.4.0
+  cloud_firestore: ^4.6.0
+  firebase_storage: ^11.1.0
+  flutter_riverpod: ^2.3.6
+  flutter_stripe: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
